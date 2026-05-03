@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="game-app" id="app">
+        <div class="game-app__canvas" id="game-container"></div>
+
+        <div class="game-app__ui">
+          <div class="scoreboard game-app__scoreboard">
+            <h1 class="scoreboard__title">Snake Game</h1>
+            <p class="scoreboard__row">
+              Best: <span class="scoreboard__value" id="best-score">0</span>
+            </p>
+            <p class="scoreboard__row">
+              Score: <span class="scoreboard__value" id="current-score">0</span>
+            </p>
+          </div>
+          <div class="modes-menu game-app__modes" id="modes-menu">
+            <label class="modes-menu__label">
+              <input
+                class="modes-menu__radio"
+                type="radio"
+                name="mode"
+                value="classic"
+                checked
+              />
+              Classic
+            </label>
+            <label class="modes-menu__label">
+              <input
+                class="modes-menu__radio"
+                type="radio"
+                name="mode"
+                value="god"
+              />
+              No Die
+            </label>
+            <label class="modes-menu__label">
+              <input
+                class="modes-menu__radio"
+                type="radio"
+                name="mode"
+                value="walls"
+              />
+              Walls
+            </label>
+            <label class="modes-menu__label">
+              <input
+                class="modes-menu__radio"
+                type="radio"
+                name="mode"
+                value="portal"
+              />
+              Portal
+            </label>
+            <label class="modes-menu__label">
+              <input
+                class="modes-menu__radio"
+                type="radio"
+                name="mode"
+                value="speed"
+              />
+              Speed
+            </label>
+          </div>
+
+          <div class="controls game-app__controls">
+            <button class="button controls__btn" id="btn-play">Play</button>
+            <button class="button controls__btn" id="btn-exit">Exit</button>
+            <button class="button button--hidden controls__btn" id="btn-menu">
+              Menu
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
